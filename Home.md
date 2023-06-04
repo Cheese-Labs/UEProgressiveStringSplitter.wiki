@@ -1,3 +1,5 @@
+# How to Use Progressive String Splitter for ChatGPT
+
 ## 1. Create an instance of Progressive String Splitter
 
 Call the function `CreateSplitter` and promote the returned value to a variable:
