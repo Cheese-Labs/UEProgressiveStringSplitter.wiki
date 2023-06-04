@@ -40,7 +40,7 @@ The `WindUp` function flushes all received but not returned strings to a sentenc
 
 <img width="1059" alt="project" src="https://github.com/Cheese-Labs/UEProgressiveStringSplitter/assets/4627169/b31fc848-8cb8-4d47-8741-6b41fb9696dc">
 
-The sample project provides a simulated example of progressive strings. To check an example, go to the release page to download a binary release (for Windows 64-bit) and run it by yourself.
+The sample project provides a simulated example of progressive strings. To check an example, go to the [release page](https://github.com/Cheese-Labs/UEProgressiveStringSplitter/releases) to download a binary release (for Windows 64-bit) and run it by yourself.
 
 To check the blueprint for using this plugin, purchase the plugin and install to your engine, clone this project and enable the plugin. You can check Graph of DemoUI widget for an example use of this plugin.
  
